@@ -5,6 +5,7 @@ import org.springframework.stereotype.Controller;
 import org.springframework.ui.Model;
 import org.springframework.web.bind.annotation.GetMapping;
 
+import com.app.web.entidad.Usuarios;
 import com.app.web.servicio.Usuario_Servicio;
 
 
@@ -20,4 +21,12 @@ public class Usuario_Controlador {
 		modelo.addAttribute("usuarios",servicio.listado_usuarios());
 		return "usuarios";
 	}
+	
+	@GetMapping("/usuarios/nuevo")
+	public String Crear_Usuario_Formulario(Model modelo) {
+		Usuarios usuario = new Usuarios();
+		modelo.addAttribute("usuario",usuario);
+		return "crear_usuario";
+	}
+	
 }
