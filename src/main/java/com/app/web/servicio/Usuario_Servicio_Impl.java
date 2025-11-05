@@ -22,4 +22,26 @@ public class Usuario_Servicio_Impl implements Usuario_Servicio {
 		
 	}
 
+	@Override
+	public Usuarios guardar_usuario(Usuarios usuario) {
+		
+		return repositorio.save(usuario);
+		
+	}
+
+	@Override
+	public Usuarios Obtener_Estudiante_Id(long id) {
+		return repositorio.findById(id).get();
+	}
+
+	@Override
+	public Usuarios Actualizar_Usuario_Id(Usuarios usuario) {
+		return repositorio.save(usuario);
+	}
+
+	@Override
+	public void Eliminar_Usuario(Long id) {
+		repositorio.deleteById(id);
+	}
+
 }
