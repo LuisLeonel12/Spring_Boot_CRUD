@@ -39,11 +39,27 @@ public class Usuario_Controlador {
 		return "redirect:/usuarios";
 	}
 	
-	@GetMapping("/estudiates/editar/{id}")
+	@GetMapping("/usuarios/editar/{id}")
 	public String Mostrar_Form_editar(@PathVariable long id, Model modelo) {
-		modelo.addAttribute(USUARIO2,servicio.Obtener_Estudiante_Id(id));
+		modelo.addAttribute(USUARIO2,servicio.Obtener_Usuario_Id(id));
 		return "editar_usuario";
 	}
 	
+	@PostMapping("/usuarios/{id}")
+	public String Actualizar_usuario(@PathVariable long id, @ModelAttribute("usuarios") Usuarios Usuario,Model modelo) {		
+		
+		Usuarios Usuario_Existente = servicio.Obtener_Usuario_Id(id);
+		Usuario_Existente.setId(id);
+		Usuario_Existente.setNombre(Usuario.getNombre());
+		Usuario_Existente.setNombre(Usuario.getApellido());
+		Usuario_Existente.setNombre(Usuario.getEmail());
+		servicio.Actualizar_Usuario_Id(Usuario_Existente);
+		return "redirect:/estudiantes";
+	}
+	
+	@GetMapping("/usuarios/{id}")
+	public String Eliminar_Estudiante(@PathVariable long id) {
+		return "redirect:/estudiantes";
+	}
 	
 }

@@ -12,7 +12,7 @@ public interface Usuario_Servicio {
 	
 	public Usuarios guardar_usuario(Usuarios usuario);
 	
-	public Usuarios Obtener_Estudiante_Id(long id);
+	public Usuarios Obtener_Usuario_Id(long id);
 	
 	public Usuarios Actualizar_Usuario_Id(Usuarios usuario);
 	

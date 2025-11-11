@@ -30,7 +30,7 @@ public class Usuario_Servicio_Impl implements Usuario_Servicio {
 	}
 
 	@Override
-	public Usuarios Obtener_Estudiante_Id(long id) {
+	public Usuarios Obtener_Usuario_Id(long id) {
 		return repositorio.findById(id).get();
 	}
 

@@ -2,7 +2,7 @@
 <html xmlns:th="http://www.thymeleaf.org">
 <head>
 <meta charset="UTF-8">
-<title>REGISTRO DE USUARIOS</title>
+<title>AGREGAR USUARIOS</title>
 <link
 	href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
 	rel="stylesheet"
@@ -13,11 +13,13 @@
 
 
 	<nav class="navbar navbar-expand-md bg-dark navbar-dark">
-    <a class="navbar-brand" href="#">Control de usuarios</a>
     <div class="collapse navbar-collapse" id="collapsibleNavbar">
         <ul class="navbar-nav">
             <li class="nav-item">
-                <a class="nav-link" th:href="@{/usuarios}">Control de usuarios</a>
+                <a class="nav-link" th:href="@{/usuarios}">Listado de Ususarios</a>
+            </li>
+            <li>
+            	<a class="nav-link" th:href="@{/usuarios/nuevo}">Agregar Usuario</a>
             </li>
         </ul>
     </div>
